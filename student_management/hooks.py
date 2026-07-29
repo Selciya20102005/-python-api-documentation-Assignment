@@ -5,6 +5,16 @@ app_description = "student managemnet system"
 app_email = "selciya.k2005@gmail.com"
 app_license = "mit"
 
+
+export_python_type_annotations = True
+fixtures = [
+    {
+        "doctype": "Property Setter",
+        "filters": [
+            ["doc_type", "=", "Tag"]
+        ]
+    }
+]
 # Apps
 # ------------------
 
