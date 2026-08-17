@@ -1,3 +1,13 @@
+# Python API Documentation Assignment
+
+## API Code Path
+
+`student_management/api.py`
+
+## Postman Testing Evidence
+
+https://drive.google.com/drive/folders/1Mdto6BVEYiSszBi2q6iT3JvCqbBVusfR?usp=sharing
+
 ### stuent management
 
 student managemnet system
